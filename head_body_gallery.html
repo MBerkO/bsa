@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Head &amp; Body Variations</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f5f5f7;
+            padding: 40px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        h1 {
+            color: #1d1d1f;
+            margin-bottom: 10px;
+        }
+
+        p {
+            color: #86868b;
+            margin-bottom: 30px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+            gap: 24px;
+            width: 100%;
+            max-width: 1100px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 20px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+            cursor: pointer;
+            transition: all 0.2s;
+            border: 2px solid transparent;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+        }
+
+        .card.active {
+            border-color: #007aff;
+            background-color: #f0f7ff;
+        }
+
+        .icon-box {
+            width: 70px;
+            height: 70px;
+        }
+
+        .label {
+            font-size: 0.8rem;
+            color: #1d1d1f;
+            text-align: center;
+            font-weight: 500;
+        }
+
+        .section-title {
+            grid-column: 1 / -1;
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #1d1d1f;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            border-bottom: 1px solid #e5e5e5;
+            padding-bottom: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Head &amp; Body Variations</h1>
+    <p>Click to test these abstract figure concepts.</p>
+
+    <div class="gallery">
+
+        <div class="section-title">Geometric Primitives</div>
+
+        <!-- 1. Circles (Original) -->
+        <div class="card" onclick="setFavicon(this)">
+            <div class="icon-box">
+                <svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="512" height="512" rx="128" fill="#007aff" />
+                    <circle cx="256" cy="170" r="60" fill="white" />
+                    <circle cx="256" cy="340" r="90" fill="white" opacity="0.7" />
+                </svg>
+            </div>
+            <span class="label">1. Two Circles</span>
+        </div>
+        <!-- 2. Circle & Rect -->
+        <div class="card" onclick="setFavicon(this)">
+            <div class="icon-box">
+                <svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="512" height="512" rx="128" fill="#007aff" />
+                    <circle cx="256" cy="160" r="60" fill="white" />
+                    <rect x="196" y="250" width="120" height="150" rx="20" fill="white" opacity="0.8" />
+                </svg>
+            </div>
+            <span class="label">2. Totem</span>
+        </div>
+        <!-- 3. Circle & Pill -->
+        <div class="card" onclick="setFavicon(this)">
+            <div class="icon-box">
+                <svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="512" height="512" rx="128" fill="#007aff" />
+                    <circle cx="256" cy="150" r="50" fill="white" />
+                    <rect x="186" y="230" width="140" height="180" rx="70" fill="white" opacity="0.8" />
+                </svg>
+            </div>
+            <span class="label">3. Oval Body</span>
+        </div>
+        <!-- 4. Circle & Arch -->
+        <div class="card" onclick="setFavicon(this)">
+            <div class="icon-box">
+                <svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="512" height="512" rx="128" fill="#007aff" />
+                    <circle cx="256" cy="160" r="60" fill="white" />
+                    <path d="M166 400 V 320 A 90 90 0 0 1 346 320 V 400" fill="white" opacity="0.8" />
+                </svg>
+            </div>
+            <span class="label">4. Arch</span>
+        </div>
+        <!-- 5. Trapezoid Body -->
+        <div class="card" onclick="setFavicon(this)">
+            <div class="icon-box">
+                <svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="512" height="512" rx="128" fill="#007aff" />
+                    <circle cx="256" cy="150" r="60" fill="white" />
+                    <path d="M196 240 L 316 240 L 346 400 L 166 400 Z" fill="white" opacity="0.8" />
+                </svg>
+            </div>
+            <span class="label">5. Trapezoid</span>
+        </div>
+
+        <div class="section-title">Users / Avatars</div>
+
+        <!-- 6. Classic User -->
+        <div class="card" onclick="setFavicon(this)">
+            <div class="icon-box">
+                <svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="512" height="512" rx="128" fill="#007aff" />
+                    <path
+                        d="M256 256c53 0 96-43 96-96s-43-96-96-96-96 43-96 96 43 96 96 96zm0 48c-63.6 0-192 32-192 96v32h384v-32c0-64-128.4-96-192-96z"
+                        fill="white" />
+                </svg>
+            </div>
+            <span class="label">6. Avatar</span>
+        </div>
+        <!-- 7. Rounded User -->
+        <div class="card" onclick="setFavicon(this)">
+            <div class="icon-box">
+                <svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="512" height="512" rx="128" fill="#007aff" />
+                    <circle cx="256" cy="230" r="80" fill="white" />
+                    <path d="M156 420 Q 256 310 356 420" fill="white" />
+                </svg>
+            </div>
+            <span class="label">7. Peeking</span>
+        </div>
+        <!-- 8. Floating Head -->
+        <div class="card" onclick="setFavicon(this)">
+            <div class="icon-box">
+                <svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="512" height="512" rx="128" fill="#007aff" />
+                    <circle cx="256" cy="180" r="70" fill="white" />
+                    <ellipse cx="256" cy="380" rx="120" ry="60" fill="white" opacity="0.6" />
+                </svg>
+            </div>
+            <span class="label">8. Abstract Float</span>
+        </div>
+        <!-- 9. Keyhole -->
+        <div class="card" onclick="setFavicon(this)">
+            <div class="icon-box">
+                <svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="512" height="512" rx="128" fill="#007aff" />
+                    <circle cx="256" cy="180" r="70" fill="white" />
+                    <path d="M186 280 L 326 280 L 376 420 L 136 420 Z" fill="white" />
+                </svg>
+            </div>
+            <span class="label">9. Pawn Shape</span>
+        </div>
+
+        <div class="section-title">Stylized &amp; Abstract</div>
+
+        <!-- 10. Split Body -->
+        <div class="card" onclick="setFavicon(this)">
+            <div class="icon-box">
+                <svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="512" height="512" rx="128" fill="#007aff" />
+                    <circle cx="256" cy="160" r="60" fill="white" />
+                    <rect x="250" y="240" width="80" height="150" fill="white" opacity="0.9" />
+                    <rect x="182" y="240" width="60" height="150" fill="white" opacity="0.5" />
+                </svg>
+            </div>
+            <span class="label">10. Two-Tone Body</span>
+        </div>
+        <!-- 11. Connected -->
+        <div class="card" onclick="setFavicon(this)">
+            <div class="icon-box">
+                <svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="512" height="512" rx="128" fill="#007aff" />
+                    <path
+                        d="M256 120 C 278 120 316 140 316 190 C 316 230 286 250 256 250 C 226 250 196 230 196 190 C 196 140 234 120 256 120 Z M 256 270 C 206 270 156 320 156 420 H 356 C 356 320 306 270 256 270 Z"
+                        fill="white" />
+                </svg>
+            </div>
+            <span class="label">11. Fluid</span>
+        </div>
+        <!-- 12. Outline Style -->
+        <div class="card" onclick="setFavicon(this)">
+            <div class="icon-box">
+                <svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="512" height="512" rx="128" fill="#007aff" />
+                    <circle cx="256" cy="180" r="60" fill="none" stroke="white" stroke-width="30" />
+                    <path d="M166 400 C 166 300 346 300 346 400" fill="none" stroke="white" stroke-width="30"
+                        stroke-linecap="round" />
+                </svg>
+            </div>
+            <span class="label">12. Outline</span>
+        </div>
+        <!-- 13. Minimal Dot & Line -->
+        <div class="card" onclick="setFavicon(this)">
+            <div class="icon-box">
+                <svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="512" height="512" rx="128" fill="#007aff" />
+                    <circle cx="256" cy="180" r="50" fill="white" />
+                    <line x1="256" y1="260" x2="256" y2="400" stroke="white" stroke-width="60" stroke-linecap="round" />
+                </svg>
+            </div>
+            <span class="label">13. Stick Figure</span>
+        </div>
+        <!-- 14. Rect Head -->
+        <div class="card" onclick="setFavicon(this)">
+            <div class="icon-box">
+                <svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="512" height="512" rx="128" fill="#007aff" />
+                    <rect x="216" y="140" width="80" height="80" rx="20" fill="white" />
+                    <rect x="186" y="250" width="140" height="150" rx="30" fill="white" opacity="0.8" />
+                </svg>
+            </div>
+            <span class="label">14. Robo/Blocky</span>
+        </div>
+
+        <div class="section-title">Medical / Scan</div>
+
+        <!-- 15. Cross Body -->
+        <div class="card" onclick="setFavicon(this)">
+            <div class="icon-box">
+                <svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="512" height="512" rx="128" fill="#007aff" />
+                    <circle cx="256" cy="160" r="50" fill="white" />
+                    <path d="M216 230 H 296 V 300 H 366 V 380 H 296 V 430 H 216 V 380 H 146 V 300 H 216 Z"
+                        fill="white" />
+                </svg>
+            </div>
+            <span class="label">15. Medical Man</span>
+        </div>
+        <!-- 16. Grid Overlay -->
+        <div class="card" onclick="setFavicon(this)">
+            <div class="icon-box">
+                <svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="512" height="512" rx="128" fill="#007aff" />
+                    <circle cx="256" cy="170" r="60" fill="white" />
+                    <path d="M196 260 H 316 V 400 H 196 Z" fill="white" opacity="0.5" />
+                    <path d="M196 310 H 316 M 196 360 H 316 M 256 260 V 400" stroke="#007aff" stroke-width="10" />
+                </svg>
+            </div>
+            <span class="label">16. Body Grid</span>
+        </div>
+        <!-- 17. Target Body -->
+        <div class="card" onclick="setFavicon(this)">
+            <div class="icon-box">
+                <svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="512" height="512" rx="128" fill="#007aff" />
+                    <circle cx="256" cy="170" r="50" fill="white" />
+                    <circle cx="256" cy="330" r="100" fill="none" stroke="white" stroke-width="20" />
+                    <circle cx="256" cy="330" r="60" fill="white" opacity="0.5" />
+                </svg>
+            </div>
+            <span class="label">17. Target</span>
+        </div>
+        <!-- 18. Scan Lines -->
+        <div class="card" onclick="setFavicon(this)">
+            <div class="icon-box">
+                <svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="512" height="512" rx="128" fill="#007aff" />
+                    <rect x="226" y="120" width="60" height="60" rx="30" fill="white" />
+                    <rect x="196" y="210" width="120" height="20" rx="10" fill="white" />
+                    <rect x="186" y="250" width="140" height="20" rx="10" fill="white" />
+                    <rect x="186" y="290" width="140" height="20" rx="10" fill="white" />
+                    <rect x="186" y="330" width="140" height="20" rx="10" fill="white" />
+                    <rect x="196" y="370" width="120" height="20" rx="10" fill="white" />
+                </svg>
+            </div>
+            <span class="label">18. Slice</span>
+        </div>
+        <!-- 19. Vitruvian Abstract -->
+        <div class="card" onclick="setFavicon(this)">
+            <div class="icon-box">
+                <svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="512" height="512" rx="128" fill="#007aff" />
+                    <circle cx="256" cy="256" r="180" fill="none" stroke="white" stroke-width="10" opacity="0.5" />
+                    <circle cx="256" cy="170" r="50" fill="white" />
+                    <line x1="256" y1="220" x2="256" y2="380" stroke="white" stroke-width="40" />
+                    <line x1="180" y1="260" x2="332" y2="260" stroke="white" stroke-width="30" />
+                </svg>
+            </div>
+            <span class="label">19. Vitruvian</span>
+        </div>
+        <!-- 20. Negative Space -->
+        <div class="card" onclick="setFavicon(this)">
+            <div class="icon-box">
+                <svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="512" height="512" rx="128" fill="#1d1d1f" />
+                    <circle cx="256" cy="180" r="60" fill="#007aff" />
+                    <path d="M166 420 C 166 320 346 320 346 420" fill="#007aff" />
+                </svg>
+            </div>
+            <span class="label">20. Negative Dark</span>
+        </div>
+        <!-- 21. Big Body -->
+        <div class="card" onclick="setFavicon(this)">
+            <div class="icon-box">
+                <svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="512" height="512" rx="128" fill="#007aff" />
+                    <circle cx="256" cy="140" r="50" fill="white" />
+                    <path d="M156 420 L 196 230 L 316 230 L 356 420 Z" fill="white" opacity="0.8" />
+                </svg>
+            </div>
+            <span class="label">21. Big Stance</span>
+        </div>
+
+    </div>
+
+    <script>
+        function setFavicon(cardElement) {
+            document.querySelectorAll('.card').forEach(c => c.classList.remove('active'));
+            cardElement.classList.add('active');
+
+            const svgBox = cardElement.querySelector('.icon-box');
+            let svgContent = svgBox.innerHTML;
+
+            if (!svgContent.includes('xmlns=')) {
+                svgContent = svgContent.replace('<svg', '<svg xmlns="http://www.w3.org/2000/svg"');
+            }
+
+            const blob = new Blob([svgContent], { type: 'image/svg+xml' });
+            const url = URL.createObjectURL(blob);
+
+            let link = document.querySelector("link[rel*='icon']");
+            if (!link) {
+                link = document.createElement('link');
+                link.rel = 'icon';
+                document.head.appendChild(link);
+            }
+            link.type = 'image/svg+xml';
+            link.href = url;
+        }
+    </script>
+</body>
+
+</html>
